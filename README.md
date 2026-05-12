@@ -50,6 +50,12 @@ Open [http://localhost:3000](http://localhost:3000)
 
 > **Note:** The app works fully without Supabase credentials using mock price data and localStorage persistence.
 
+
+![SmartCart Login page: ]
+<img width="1360" height="837" alt="Screenshot 2026-05-12 221112" src="https://github.com/user-attachments/assets/34ac9b79-a2bd-4fbc-a2f4-28d08251703b" />
+
+
+
 ## Project Structure
 
 ```
